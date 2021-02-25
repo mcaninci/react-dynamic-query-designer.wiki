@@ -20,7 +20,7 @@ QuickPanel Meta Data
 
 Functions Meta Data
 
- stringFunctionItem: [
+     stringFunctionItem: [
         {
          id: 0, => must be uniqe
           content: "SubstringCost", =>menu name
@@ -38,7 +38,7 @@ Functions Meta Data
 
 Function Convert
 
-functionConvertType: [
+     functionConvertType: [
         {
           language: "c#",
           functions: [
@@ -66,10 +66,10 @@ functionConvertType: [
         },
 
 
-//TODO(mci)
-*Refactoring
-*Redux implementation
-*Bugfix
-*Design rules will be activated for functions and other items in the future.
+ //TODO(mci)
+   * Refactoring
+   * Redux implementation
+   * Bugfix
+   * Design rules will be activated for functions and other items in the future.
 
 

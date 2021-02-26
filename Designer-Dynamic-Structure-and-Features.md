@@ -77,10 +77,10 @@ Function Convert
 * relationalOperatorsItem
 * logicalOperatorsItem
 * expressionOperatorsItem
+* customOperandsItem
 * FixedValueItem
 * functionConvertType
 * operatorsConvertType
-customOperandsItem
 
 
  //TODO(mci)

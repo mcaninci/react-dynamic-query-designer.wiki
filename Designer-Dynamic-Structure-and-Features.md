@@ -65,6 +65,23 @@ Function Convert
           ]
         },
 
+# Designer Properties
+
+* queryLanguange
+* isExpression
+* queryTextFormula
+* NumberFunctionItem 
+* QuickPanel 
+* stringFunctionItem
+* dateFunctionItem 
+* relationalOperatorsItem
+* logicalOperatorsItem
+* expressionOperatorsItem
+* FixedValueItem
+* functionConvertType
+* operatorsConvertType
+customOperandsItem
+
 
  //TODO(mci)
    * Refactoring
